@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+python-dotenv
+scikit-learn
+matplotlib
+seaborn
+scipy
+umap-learn
