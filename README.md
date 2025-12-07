@@ -325,29 +325,6 @@ See `requirements.txt` for versions.
 
 ---
 
-## Presentation Slides
-
-**16-slide final presentation** covers:
-
-**Slides 1–8 (Pratheek):**
-1. Title slide
-2. Motivation & problem statement
-3. Data collection methodology
-4. Data preprocessing & feature engineering
-5. Correlation analysis & AQI patterns
-6. Machine learning models overview
-7. Supervised model performance
-8. Feature importance rankings
-
-**Slides 9–16 (Teja):**
-9. Why tree models achieve perfect accuracy
-10. Unsupervised learning approach (PCA, K-Means, DBSCAN)
-11. Clustering results (t-SNE visualizations)
-12. Clustering results (UMAP visualizations)
-13. Supervised vs. unsupervised comparison
-14. Project limitations & caveats
-15. Conclusions & future work
-16. Thank you slide
 
 ---
 
@@ -390,8 +367,8 @@ See `requirements.txt` for versions.
 ## Contact & Support
 
 **Questions or Issues?**
-- Pratheek Eranki: [U00936347@student.uta.edu]
-- Sai Teja Koppolu: [U00958893@student.uta.edu]
+- Pratheek Eranki: [U00936347][seranki@memphis.edu]
+- Sai Teja Koppolu: [U00958893]
 
 **Course Instructor:**
 - Dr. Md Zahangir Alom (COMP 7/8150 — Fundamentals of Data Science)
